@@ -1,18 +1,15 @@
 {
-	"ofKastore" :
-	{
+	"ofKastore" : {
 		"class" : "nomadhero",
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "limes/heroes/kastore/spec-small.png",
 			"specialtyLarge" : "limes/heroes/kastore/spec-large.png",
 			"large" : "limes/heroes/kastore/portrait-large.png",
 			"small" : "limes/heroes/kastore/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -30,8 +27,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "archery"
@@ -41,7 +37,7 @@
 				"skill" : "luck"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "tusk1"
 		}

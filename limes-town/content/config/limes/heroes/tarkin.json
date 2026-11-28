@@ -1,22 +1,18 @@
 {
-	"ofTarkin" : 
-	{
+	"ofTarkin" : {
 		"class" : "ofTechnik",
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "limes/heroes/tarkin/spec-small.png",
 			"specialtyLarge" : "limes/heroes/tarkin/spec-large.png",
 			"large" : "limes/heroes/tarkin/portrait-large.png",
 			"small" : "limes/heroes/tarkin/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"visions"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -33,8 +29,7 @@
 				"min" : 3
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -44,7 +39,7 @@
 				"skill" : "mysticism"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"mysticism" : {
@@ -58,5 +53,3 @@
 		}
 	}
 }
-
-

@@ -1,18 +1,15 @@
 {
-	"ofMeltes" :
-	{
+	"ofMeltes" : {
 		"class" : "nomadhero",
 		"female" : true,
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "limes/heroes/meltes/spec-small.png",
 			"specialtyLarge" : "limes/heroes/meltes/spec-large.png",
 			"large" : "limes/heroes/meltes/portrait-large.png",
 			"small" : "limes/heroes/meltes/portrait-small.png"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -40,7 +37,7 @@
 				"skill" : "tactics"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"armorer" : {

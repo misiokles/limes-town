@@ -1,28 +1,20 @@
 {
-	"limes" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"limes" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 1",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
-					},
-					
+					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 2",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 4,
 						"ore" : 5,
@@ -31,15 +23,13 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 3",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 5,
@@ -48,15 +38,13 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4" : 
-				{
+				"mageGuild4" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 4",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 5,
@@ -65,175 +53,161 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild3"
 				},
-				"tavern" :
-				{
+				"tavern" : {
 					"name" : "Tavern",
 					"description" : "The Tavern increases increases morale for troops defending the city.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "Fort",
 					"description" : "The Fort provides your town with defensive walls.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
-					},
-					
+					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "Citadel",
 					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					},
-					
+
 					"upgrades" : "fort"
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "Castle",
 					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
 					},
-					
+
 					"upgrades" : "citadel"
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "Village Hall",
 					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
-					
+
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "Town Hall",
 					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
-					
-					"requires" : [ "tavern" ],
+
+					"requires" : [
+						"tavern"
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "City Hall",
 					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", [ "mageGuild1" ], [ "blacksmith" ], [ "marketplace" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"marketplace"
+						]
+					],
+
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "Capitol",
 					"description" : "The Capitol earns your kingdom 4000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					
-					"requires" : [ "castle" ],
+
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "Marketplace",
 					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"description" : "The Resource Silo provides you with an additional +1 crystal each day.",
 					"name" : "Resource Silo",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"requires" : [ "marketplace" ],
-					
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "The Blacksmith provides your armies with Ballista.",
 					"name" : "Blacksmith",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 1000
-					},
-					
+					}
 				},
-				"special1" :
-				{
+				"special1" : {
 					"description" : "The Wall Gate increases the -wip- of any visiting hero for next battle by +1.",
 					"name" : "Wall Gate",
 					"cost" : {
 						"gold" : 1000
 					},
-					"requires" : [ "resourceSilo" ],
-					
+					"requires" : [
+						"resourceSilo"
+					]
 				},
-				"special2" :
-				{
+				"special2" : {
 					"description" : "The Caravan Pole increases the -wip- skill of any visiting hero by +1.",
 					"name" : "Caravan",
 					"cost" : {
 						"gems" : 5,
 						"gold" : 1000
 					},
-					"requires" : [ "mageGuild1" ],
-					
+					"requires" : [
+						"mageGuild1"
+					]
 				},
-                               "special3" :
-				{
+				"special3" : {
 					"name" : "Well",
 					"description" : "The Well allows -wip-.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"gold" : 2000
-					},
-					
+					}
 				},
-				"grail" :
-				{
+				"grail" : {
 					"description" : "The Sand Storm -wip-.",
 					"name" : "Sand Storm",
-					
+
 					"mode" : "grail"
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"description" : "Penguin Ruins allows you to recruit Young Penguins.",
 					"name" : "Penguin Ruins",
 					"cost" : {
@@ -241,22 +215,28 @@
 						"ore" : 5,
 						"wood" : 5
 					},
-					"requires" : [ "fort" ],
-					
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "Frostsabre Caves allows you to recruit Frost Tigers.",
 					"name" : "Ziggurat",
 					"cost" : {
 						"gold" : 1500,
 						"ore" : 10
 					},
-					"requires" : [ "allOf", [ "fort" ], [ "blacksmith" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"blacksmith"
+						]
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "Sleeping Queen allows you to recruit -wip-.",
 					"name" : "Sleeping Queen",
 					"cost" : {
@@ -266,11 +246,17 @@
 						"mercury" : 5,
 						"gems" : 5
 					},
-					"requires" : [ "allOf", [ "dwellingLvl1" ], [ "blacksmith" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"blacksmith"
+						]
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "Belveder allows you to recruit -wip-.",
 					"name" : "Belveder",
 					"cost" : {
@@ -281,12 +267,12 @@
 						"crystal" : 3,
 						"gems" : 3,
 						"sulfur" : 3
-						},
-					"requires" : [ "dwellingLvl3" ],
-					
+					},
+					"requires" : [
+						"dwellingLvl3"
+					]
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "Sun Temple allows you to recruit Falcons.",
 					"name" : "Sun Temple",
 					"cost" : {
@@ -295,11 +281,17 @@
 						"wood" : 5,
 						"mercury" : 5
 					},
-					"requires" : [ "allOf", [ "dwellingLvl1" ], [ "dwellingLvl2" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"dwellingLvl2"
+						]
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "Seteshi Temple allows you to recruit dragon1s.",
 					"name" : "Seteshi Temple",
 					"cost" : {
@@ -309,11 +301,17 @@
 						"sulfur" : 5,
 						"gems" : 5
 					},
-					"requires" : [ "allOf", [ "dwellingLvl3" ], [ "dwellingLvl5" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl3"
+						],
+						[
+							"dwellingLvl5"
+						]
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "giant Pit allows you to recruit Sandgiants.",
 					"name" : "giant Pit",
 					"cost" : {
@@ -325,11 +323,17 @@
 						"crystal" : 10,
 						"gems" : 10
 					},
-					"requires" : [ "allOf", [ "dwellingLvl6" ], [ "mageGuild1" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl6"
+						],
+						[
+							"mageGuild1"
+						]
+					]
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "Upg. Penguin Ruins allows you to recruit King Penguins.",
 					"name" : "Upg. Penguin Ruins",
 					"cost" : {
@@ -337,11 +341,10 @@
 						"wood" : 5,
 						"ore" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingUpLvl2" :
-				{
+				"dwellingUpLvl2" : {
 					"description" : "Upg. Frostsabre Caves allows you to recruit Glacial Tigers.",
 					"name" : "Upg. Frostsabre Caves",
 					"cost" : {
@@ -349,11 +352,10 @@
 						"ore" : 5,
 						"wood" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl2"
 				},
-				"dwellingUpLvl3" :
-				{
+				"dwellingUpLvl3" : {
 					"description" : "Upg. Sleeping Queen allows you to recruit Primal -wip-.",
 					"name" : "Upg. Sleeping Queen",
 					"cost" : {
@@ -361,12 +363,19 @@
 						"ore" : 10,
 						"wood" : 5
 					},
-					
-					"requires" :   [ "allOf", ["fort"],["dwellingUpLvl1"] ],		
+
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingUpLvl1"
+						]
+					],
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "Upg. Belveder allows you to recruit -wip-.",
 					"name" : "Upg. Belveder",
 					"cost" : {
@@ -376,11 +385,10 @@
 						"gold" : 1500,
 						"crystal" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
+				"dwellingUpLvl5" : {
 					"description" : "Sun Temple allows you to recruit Sets Falcons.",
 					"name" : "Sun Temple",
 					"cost" : {
@@ -389,12 +397,11 @@
 						"gold" : 2000,
 						"crystal" : 10
 					},
-					
+
 					//"requires" : [ "mageGuild1" ],
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "Upg. Seteshi Temple allows you to recruit dragon2s.",
 					"name" : "Upg. Seteshi Temple",
 					"cost" : {
@@ -406,11 +413,10 @@
 						"crystal" : 6,
 						"gems" : 6
 					},
-					
+
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "Upg. giant Pit allows you to recruit Ancient Sandgiants.",
 					"name" : "Upg. giant Pit",
 					"cost" : {
@@ -419,11 +425,10 @@
 						"wood" : 10,
 						"sulfur" : 30
 					},
-					
+
 					"upgrades" : "dwellingLvl7"
 				}
 			}
 		}
 	}
 }
-

@@ -1,18 +1,15 @@
 {
-	"ofJulian" :
-	{
+	"ofJulian" : {
 		"class" : "nomadhero",
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "limes/heroes/julian/spec-small.png",
 			"specialtyLarge" : "limes/heroes/julian/spec-large.png",
 			"large" : "limes/heroes/julian/portrait-large.png",
 			"small" : "limes/heroes/julian/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -30,8 +27,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "pathfinding"
@@ -41,10 +37,9 @@
 				"skill" : "offence"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "tusk1"
 		}
 	}
 }
-

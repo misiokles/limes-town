@@ -1,35 +1,33 @@
 {
-	"giant2":
-	{
-		"name" :
-		{
+	"giant2" : {
+		"name" : {
 			"plural" : "Frost Giants",
 			"singular" : "Frost Giant"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 8,
 			"min" : 3
 		},
 		"faction" : "limes",
 		"aiValue" : 4000,
 		"attack" : 25,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 5000,
 			"crystal" : 3
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 60,
 			"min" : 50
 		},
 		"defense" : 20,
 		"fightValue" : 4635,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "limes/battle/giant2.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "limes/map/giant2mini.def",
 			"iconSmall" : "limes/iconsSmall/giant2s.bmp",
 			"iconLarge" : "limes/iconsBig/giant2l.bmp",
@@ -38,9 +36,8 @@
 		"growth" : 1,
 		"hitPoints" : 300,
 		"level" : 7,
-	    "doubleWide" : true,		
-		"sound" :
-		{
+		"doubleWide" : true,
+		"sound" : {
 			"attack" : "limes/giantatk.wav",
 			"defend" : "limes/gianthit.wav",
 			"killed" : "limes/giantdie.wav",
@@ -48,20 +45,25 @@
 			"wince" : "limes/gianthit.wav"
 		},
 		"speed" : 10,
-		"abilities" :
-		{
-		"fearless" :
-			{
+		"abilities" : {
+			"fearless" : {
 				"type" : "FEARFUL",
 				"valueType" : "AT_MOST",
-				"val" : 0},
-		"KING3" :
-			{
+				"val" : 0
+			},
+			"KING3" : {
 				"type" : "KING",
 				"val" : 3
 			},
-			"enchanted" : 
-			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "val": 1, "addInfo": {"spell": "spell.bloodlust", "massive": false}}
+			"enchanted" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"val" : 1,
+				"addInfo" : {
+					"spell" : "spell.bloodlust",
+					"massive" : false
+				}
+			}
 		}
 	}
 }

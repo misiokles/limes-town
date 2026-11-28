@@ -1,17 +1,14 @@
 {
-	"ofMaximus" :
-	{
+	"ofMaximus" : {
 		"class" : "nomadhero",
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "limes/heroes/maximus/spec-small.png",
 			"specialtyLarge" : "limes/heroes/maximus/spec-large.png",
 			"large" : "limes/heroes/maximus/portrait-large.png",
 			"small" : "limes/heroes/maximus/portrait-small.png"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -29,8 +26,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "diplomacy"
@@ -40,7 +36,7 @@
 				"skill" : "resistance"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "tusk1"
 		}

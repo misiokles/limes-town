@@ -1,23 +1,19 @@
 {
-	"ofResurrecta" :
-	{
+	"ofResurrecta" : {
 		"class" : "ofTechnik",
 		"female" : true,
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "limes/heroes/resurrecta/spec-small.png",
 			"specialtyLarge" : "limes/heroes/resurrecta/spec-large.png",
 			"large" : "limes/heroes/resurrecta/portrait-large.png",
 			"small" : "limes/heroes/resurrecta/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -35,8 +31,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -46,7 +41,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"chainLightning" : {

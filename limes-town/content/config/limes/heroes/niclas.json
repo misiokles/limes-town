@@ -1,18 +1,14 @@
 {
-	"ofNiclas" :
-	{
+	"ofNiclas" : {
 		"class" : "nomadhero",
 
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "limes/heroes/niclas/spec-small.png",
 			"specialtyLarge" : "limes/heroes/niclas/spec-large.png",
 			"large" : "limes/heroes/niclas/portrait-large.png",
 			"small" : "limes/heroes/niclas/portrait-small.png"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -29,9 +25,8 @@
 				"min" : 3
 			}
 		],
-		
-		"skills" :
-		[
+
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -41,7 +36,7 @@
 				"skill" : "leadership"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"gems" : {

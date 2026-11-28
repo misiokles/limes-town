@@ -1,22 +1,18 @@
 {
-	"ofSeprinteer" :
-	{
+	"ofSeprinteer" : {
 		"class" : "ofTechnik",
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "limes/heroes/seprinteer/spec-small.png",
 			"specialtyLarge" : "limes/heroes/seprinteer/spec-large.png",
 			"large" : "limes/heroes/seprinteer/portrait-large.png",
 			"small" : "limes/heroes/seprinteer/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"magicArrow"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -34,8 +30,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -45,7 +40,7 @@
 				"skill" : "sorcery"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"sorcery" : {

@@ -5,35 +5,32 @@
 	"contact" : "",
 	"version" : "0.4",
 	"modType" : "Town",
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.5.0"
-	},	
-	"changelog" :
-	{
+	},
+	"changelog" : {
 		"0.4" : [
 			"VCMI 1.8 JSON migration: Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
 			"Migrated Fearless to FEARFUL with AT_MOST 0."
 		],
-		"0.3"   : [ "Update to vcmi-1.5 format" ]
+		"0.3" : [
+			"Update to vcmi-1.5 format"
+		]
 	},
-	"factions" :
-	[
+	"factions" : [
 		"config/limes/town/buildings.json",
 		"config/limes/town/faction.json",
 		"config/limes/town/siege.json",
 		"config/limes/town/spells.json",
 		"config/limes/town/structures.json",
 		"config/limes/town/puzzle.json"
-
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/limes/creatures/cat1.json",
 		"config/limes/creatures/cat2.json",
 		"config/limes/creatures/penguin1.json",
 		"config/limes/creatures/penguin2.json",
-        "config/limes/creatures/tusk1.json",
+		"config/limes/creatures/tusk1.json",
 		"config/limes/creatures/tusk2.json",
 		"config/limes/creatures/elemental1.json",
 		"config/limes/creatures/elemental2.json",
@@ -44,15 +41,12 @@
 		"config/limes/creatures/giant1.json",
 		"config/limes/creatures/giant2.json"
 	],
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/limes/heroes/nomadhero.json",
 		"config/limes/heroes/ofTechnik.json"
-
 	],
 
-	"heroes" :
-	[
+	"heroes" : [
 		"config/limes/heroes/seprinteer.json",
 		"config/limes/heroes/julian.json",
 		"config/limes/heroes/Meltes.json",
@@ -71,5 +65,7 @@
 		"config/limes/heroes/resurrecta.json",
 		"config/limes/heroes/texts-info3.json"
 	],
-	"objects" : [ "config/limes/dwellings" ]
+	"objects" : [
+		"config/limes/dwellings"
+	]
 }

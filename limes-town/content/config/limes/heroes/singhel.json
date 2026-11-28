@@ -1,22 +1,18 @@
 {
-	"ofSinghel" :
-	{
+	"ofSinghel" : {
 		"class" : "ofTechnik",
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "limes/heroes/singhel/spec-small.png",
 			"specialtyLarge" : "limes/heroes/singhel/spec-large.png",
 			"large" : "limes/heroes/singhel/portrait-large.png",
 			"small" : "limes/heroes/singhel/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"haste"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -34,8 +30,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -45,7 +40,7 @@
 				"skill" : "airMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"haste" : {

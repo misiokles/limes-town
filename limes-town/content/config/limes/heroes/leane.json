@@ -1,23 +1,18 @@
 {
-	"ofLeane" :
-	{
+	"ofLeane" : {
 		"class" : "ofTechnik",
 
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "limes/heroes/leane/spec-small.png",
 			"specialtyLarge" : "limes/heroes/leane/spec-large.png",
 			"large" : "limes/heroes/leane/portrait-large.png",
 			"small" : "limes/heroes/leane/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"disguise"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -35,8 +30,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -46,7 +40,7 @@
 				"skill" : "intelligence"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"intelligence" : {
@@ -60,4 +54,3 @@
 		}
 	}
 }
-

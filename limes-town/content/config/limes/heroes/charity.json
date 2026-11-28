@@ -1,19 +1,16 @@
 {
-	"ofCharity" : 
-	{
+	"ofCharity" : {
 		"class" : "nomadhero",
 		"female" : true,
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "limes/heroes/charity/spec-small.png",
 			"specialtyLarge" : "limes/heroes/charity/spec-large.png",
 			"large" : "limes/heroes/charity/portrait-large.png",
 			"small" : "limes/heroes/charity/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -30,14 +27,13 @@
 				"min" : 3
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "scouting"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "tusk1"
 		}

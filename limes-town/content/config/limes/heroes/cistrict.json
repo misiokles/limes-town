@@ -1,26 +1,20 @@
 {
-	"ofCistrict" :
-	{
+	"ofCistrict" : {
 		"class" : "ofTechnik",
 		"female" : true,
 
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "limes/heroes/cistrict/spec-small.png",
 			"specialtyLarge" : "limes/heroes/cistrict/spec-large.png",
 			"large" : "limes/heroes/cistrict/portrait-large.png",
 			"small" : "limes/heroes/cistrict/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"dispel"
 		],
 
-
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "tusk1",
 				"max" : 10,
@@ -35,17 +29,16 @@
 				"creature" : "tusk1",
 				"max" : 10,
 				"min" : 5
-			},
+			}
 		],
 
-		"skills" : 
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "wisdom"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "tusk1"
 		}

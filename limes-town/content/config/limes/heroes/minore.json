@@ -1,22 +1,18 @@
 {
-	"ofMinore" :
-	{
+	"ofMinore" : {
 		"class" : "ofTechnik",
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "limes/heroes/minore/spec-small.png",
 			"specialtyLarge" : "limes/heroes/minore/spec-large.png",
 			"large" : "limes/heroes/minore/portrait-large.png",
 			"small" : "limes/heroes/minore/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"weakness"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "cat1",
 				"max" : 30,
@@ -33,8 +29,7 @@
 				"min" : 3
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -44,7 +39,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"weakness" : {
@@ -56,4 +51,3 @@
 		}
 	}
 }
-
