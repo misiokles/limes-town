@@ -57,19 +57,16 @@
 
 		"fearless" :
 			{
-				"type" : "FEARLESS"
-			 },
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0},
 			"KING2" :
 			{
 				"type" : "KING",
 				"val" : 2
 			},
 			"enchanted" : 
-			{
-				"type" : "ENCHANTED",
-				"subtype" : "spell.bloodlust",
-				"val" : 1
-			}
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "val": 1, "addInfo": {"spell": "spell.bloodlust", "massive": false}}
 		}
 	}
 }

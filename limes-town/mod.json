@@ -3,7 +3,7 @@
 	"description" : "Limes Town",
 	"author" : "GarretDRazor from DF2, acidchalk, ROFTL Team",
 	"contact" : "",
-	"version" : "0.3",
+	"version" : "0.4",
 	"modType" : "Town",
 	"compatibility" :
 	{
@@ -11,6 +11,10 @@
 	},	
 	"changelog" :
 	{
+		"0.4" : [
+			"VCMI 1.8 JSON migration: Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated Fearless to FEARFUL with AT_MOST 0."
+		],
 		"0.3"   : [ "Update to vcmi-1.5 format" ]
 	},
 	"factions" :
