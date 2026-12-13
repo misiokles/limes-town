@@ -162,9 +162,11 @@
 					},
 					"requires" : [
 						"marketplace"
-					]
+					],
+					"produce" : { "crystal" : 1 }
 				},
 				"blacksmith" : {
+					"warMachine" : "ballista",
 					"description" : "The Blacksmith provides your armies with Ballista.",
 					"name" : "Blacksmith",
 					"cost" : {

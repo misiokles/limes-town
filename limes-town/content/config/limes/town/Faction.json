@@ -7,9 +7,9 @@
 		},
 		"name" : "Limes",
 		"boat" : "boatCastle",
-		"nativeTerrain" : "snow",
+		"nativeTerrain" : [ "snow" ],
 		"town" : {
-			"musicTheme" : "music/limes/theme",
+			"musicTheme" : ["music/limes/theme"],
 			"defaultTavern" : 5,
 			"tavernVideo" : "TAVERN.BIK",
 			"guildBackground" : "TPMAGE.bmp",
@@ -129,7 +129,6 @@
 			],
 			"mageGuild" : 5,
 			"primaryResource" : "crystal",
-			"warMachine" : "ballista",
 			"buildingsIcons" : "limes/town-hall.def",
 			"icons" : {
 				"village" : {

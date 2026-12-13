@@ -68,7 +68,7 @@
 						"mask" : [
 							"VVV",
 							"VBB",
-							"BAV"
+							"VAV"
 						]
 					}
 				}
@@ -87,7 +87,7 @@
 						"mask" : [
 							"VVV",
 							"VBB",
-							"BBA"
+							"VBA"
 						]
 					}
 				}
@@ -124,7 +124,7 @@
 						"animation" : "limes/adventure-map/dwelling-7.def",
 						"mask" : [
 							"VVV",
-							"BBV",
+							"VBV",
 							"VBA"
 						]
 					}

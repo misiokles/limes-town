@@ -43,7 +43,7 @@
 		"specialty" : {
 			"bonuses" : {
 				"weakness" : {
-					"addInfo" : 0,
+					"addInfo" : [],
 					"subtype" : "spell.weakness",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}
