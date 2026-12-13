@@ -7,9 +7,13 @@
 		},
 		"name" : "Limes",
 		"boat" : "boatCastle",
-		"nativeTerrain" : [ "snow" ],
+		"nativeTerrain" : [
+			"snow"
+		],
 		"town" : {
-			"musicTheme" : ["music/limes/theme"],
+			"musicTheme" : [
+				"music/limes/theme"
+			],
 			"defaultTavern" : 5,
 			"tavernVideo" : "TAVERN.BIK",
 			"guildBackground" : "TPMAGE.bmp",

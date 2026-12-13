@@ -9,7 +9,14 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
-		"0.5" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events.", "Updated legacy spell specialties.", "Migrated spell specialty scaling.", "Updated native terrain configuration.", "Corrected adventure map object masks."],
+		"0.5" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Migrated deprecated combat triggers to Battle Events.",
+			"Updated legacy spell specialties.",
+			"Migrated spell specialty scaling.",
+			"Updated native terrain configuration.",
+			"Corrected adventure map object masks."
+		],
 		"0.4" : [
 			"VCMI 1.8 JSON migration: Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
 			"Migrated Fearless to FEARFUL with AT_MOST 0."

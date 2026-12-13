@@ -163,7 +163,9 @@
 					"requires" : [
 						"marketplace"
 					],
-					"produce" : { "crystal" : 1 }
+					"produce" : {
+						"crystal" : 1
+					}
 				},
 				"blacksmith" : {
 					"warMachine" : "ballista",
